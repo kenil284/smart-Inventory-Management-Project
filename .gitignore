@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+my-app/node_modules/
+server/node_modules/
+
+# Environment files
+.env
+my-app/.env
+server/.env
+
+# Build outputs
+my-app/build/
+my-app/dist/
+server/dist/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Coverage
+coverage/
